@@ -10,7 +10,14 @@ The primary testing platform for Ethereal is [OpenBench](https://github.com/Andy
 
 All versions of Ethereal in this repository are considered official releases, and are given a unique version number which can be found in ``uci.c``, or by using the ``uci`` command inside the engine.
 
-The strength of Ethereal can be tracked by following various rating lists, including [CCRL's Blitz List](https://ccrl.chessdom.com/ccrl/404/), [CCRL's 40/15 List](https://ccrl.chessdom.com/ccrl/4040/), [CCRL's FRC List](https://ccrl.chessdom.com/ccrl/404FRC/), many of [FastGM's Lists](http://www.fastgm.de/#), as well as at [CEGT](http://cegt.net/) and [SPCC](https://www.sp-cc.de/).
+Ethereal peaked at #3 on the CCRL rating lists. Today, its strength is tracked on [COPE Chess](https://cope-chess.live/ratings/all-round-bullet), which has become the de facto standard for engine developers, thanks to its commitment to a more statistically rigorous testing methodology. Ethereal v14.40 is rated as follows, as of 29th December 2026.
+
+|List|Placement|ELO|Error|
+|-|-|-|-|
+|Bullet|#21|3637|+/- 4|
+|Rapid|#20|3644|+/- 7|
+|8CPU Classical|#22|3646|+/- 12|
+|DFRC Rapid|#24|3630|+/- 16|
 
 # A Note about the GPLv3
 
@@ -52,5 +59,3 @@ Minimum depth to start probing table bases (although this depth is ignored when 
 # Special Thanks
 
 I would like to thank my previous instructor, Zachary Littrell, for all of his help in my endeavors. He was my Computer Science instructor for two semesters during my senior year of high school. His encouragement, mentoring, and assistance played a vital role in the development of my Computer Science skills. In addition to being a wonderful instructor, he is also an excellent friend. He provided the guidance I needed at such a crucial time in my life, allowing me to pursue Computer Science in a way I never imagined I could.
-
-
